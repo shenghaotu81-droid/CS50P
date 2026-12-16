@@ -27,3 +27,21 @@ Course: [CS50's Introduction to Programming with Python](https://cs50.harvard.ed
 - `00-functions/` – `09-et-cetera/`: problem set solutions for each week
 - `final-project/`: final project
 - Each week folder has a `notes.md` with takeaways.
+
+## Setup and checking
+
+First-time setup (check50 lives in a repo-local virtual environment):
+
+```sh
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+Before working on a problem set, activate the environment and check from the problem folder:
+
+```sh
+source .venv/bin/activate
+cd 00-functions
+check50 cs50/problems/2022/python/indoor
+```

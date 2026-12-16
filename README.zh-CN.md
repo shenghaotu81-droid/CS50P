@@ -27,3 +27,21 @@
 - `00-functions/` – `09-et-cetera/`：每周的习题解答
 - `final-project/`：期末项目
 - 每个周文件夹里有一份 `notes.md`，记录学习心得。
+
+## 环境与判题
+
+首次安装（check50 装在仓库自己的虚拟环境里，不污染系统 Python）：
+
+```sh
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+每次做题前激活环境，再到题目目录判题：
+
+```sh
+source .venv/bin/activate
+cd 00-functions
+check50 cs50/problems/2022/python/indoor
+```
