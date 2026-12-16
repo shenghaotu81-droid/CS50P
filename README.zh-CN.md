@@ -45,3 +45,5 @@ source .venv/bin/activate
 cd 00-functions
 check50 cs50/problems/2022/python/indoor
 ```
+
+每道题的 check50 命令写在题目页面上（最后一部分是题名），一题一判，在代码所在目录运行。

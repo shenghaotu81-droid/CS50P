@@ -45,3 +45,5 @@ source .venv/bin/activate
 cd 00-functions
 check50 cs50/problems/2022/python/indoor
 ```
+
+Each problem's check50 command is on its problem page (the last part is the problem name); run it from the folder containing your code, one problem at a time.
