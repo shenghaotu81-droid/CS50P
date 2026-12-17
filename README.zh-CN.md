@@ -10,7 +10,7 @@
 
 | 周 | 主题 | 状态 |
 | -- | ---- | ---- |
-| 0 | 函数与变量 | ⬜ |
+| 0 | 函数与变量 | 🚧 |
 | 1 | 条件语句 | ⬜ |
 | 2 | 循环 | ⬜ |
 | 3 | 异常处理 | ⬜ |
@@ -26,6 +26,7 @@
 
 - `00-functions/` – `09-et-cetera/`：每周的习题解答
 - `final-project/`：期末项目
+- `learning-by-official-tutorial/`：官方 Python 教程学习笔记与学习路线
 - 每个周文件夹里有一份 `notes.md`，记录学习心得。
 
 ## 环境与判题
@@ -46,6 +47,7 @@ pip install -r requirements.txt
 source .venv/bin/activate
 cd 00-functions
 check50 cs50/problems/2022/python/indoor
+submit50 cs50/problems/2022/python/indoor
 ```
 
-每道题的 check50 命令写在题目页面上（最后一部分是题名），一题一判，在代码所在目录运行。
+每道题的 check50 和 submit50 命令写在题目页面上（最后一部分是题名），一题一判一交，在代码所在目录运行。check50 只判题，submit50 提交计分。
