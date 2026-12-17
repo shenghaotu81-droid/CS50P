@@ -38,6 +38,8 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
+Before checking for the first time, log into https://submit.cs50.io with your GitHub account and authorize it to activate check50. This is a one-time step. Locally, check50 authenticates with your existing GitHub SSH key, or a personal access token with the `repo` scope if you do not use SSH.
+
 Before working on a problem set, activate the environment and check from the problem folder:
 
 ```sh
