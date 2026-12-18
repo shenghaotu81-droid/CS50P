@@ -10,7 +10,7 @@
 
 | 周 | 主题 | 状态 |
 | -- | ---- | ---- |
-| 0 | 函数与变量 | 🚧 |
+| 0 | 函数与变量 | ✅ |
 | 1 | 条件语句 | ⬜ |
 | 2 | 循环 | ⬜ |
 | 3 | 异常处理 | ⬜ |
@@ -39,7 +39,7 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-首次判题前，先用 GitHub 账号登录 https://submit.cs50.io 并授权，激活 check50，只需一次。本地判题靠已有的 GitHub SSH 密钥认证，没有 SSH 的话用一个 repo 权限的 personal access token。
+首次判题前，先用 GitHub 账号登录 <https://submit.cs50.io> 并授权，激活 check50，只需一次。本地判题靠已有的 GitHub SSH 密钥认证，没有 SSH 的话用一个 repo 权限的 personal access token。
 
 每次做题前激活环境，再到题目目录判题：
 
